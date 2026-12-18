@@ -1,0 +1,4 @@
+-r adapters/claude/requirements.txt
+mcp==2.3.0
+ezdxf==1.4.5
+jsonschema>=4.20,<5
